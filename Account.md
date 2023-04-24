@@ -2,7 +2,6 @@
   - django의 UserCreationForm 사용
   - 계정 생성 성공했으면 reverse_lazy로 원래 있던 페이지 복귀
 
-💻 code
 <a href="https://github.com/Mindlestick/Django-pragmatic/blob/f6d4e3655d206f7eff7e455188d085cab60ce6e8/accountapp/views.py#L19" >💻 code</a>
 
 
