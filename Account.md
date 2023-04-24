@@ -64,7 +64,7 @@
 
 <img width="362" alt="스크린샷 2023-04-25 013646" src="https://user-images.githubusercontent.com/82570289/234060503-5d5f38e3-bdc6-4fa2-922c-435ab88eb70c.png">
 
-![스크린샷 2023-04-25 011051](https://user-images.githubusercontent.com/82570289/234060196-97a391ea-7e7b-4a5a-afb0-309b4d72c798.png)
+<img width="953" alt="스크린샷 2023-04-25 013510" src="https://user-images.githubusercontent.com/82570289/234060614-2a871d91-46bf-4b3a-8285-5591ba371ccf.png">
 
 </div>
 </details>
