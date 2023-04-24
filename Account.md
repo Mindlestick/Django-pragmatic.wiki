@@ -65,6 +65,8 @@
 > 게시글 리스트 노출
 <img width="362" alt="스크린샷 2023-04-25 013646" src="https://user-images.githubusercontent.com/82570289/234060503-5d5f38e3-bdc6-4fa2-922c-435ab88eb70c.png">
 
+<br>
+
 > 작성한 게시글이 없는 경우
 <img width="953" alt="스크린샷 2023-04-25 013510" src="https://user-images.githubusercontent.com/82570289/234060614-2a871d91-46bf-4b3a-8285-5591ba371ccf.png">
 
