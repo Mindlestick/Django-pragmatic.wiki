@@ -41,8 +41,17 @@
 <br>
 
 ### ✔️ 회원 탈퇴
+  - decorator 이용해 로그인한 사용자가 회원 탈퇴할 사용자와 같은지 확인
+  - 회원 탈퇴 성공했으면 reverse_lazy로 로그인 페이지 이동
 
-📷 View
+<details>
+<summary>📷 View</summary>
+<div markdown="1">
 
+![스크린샷 2023-04-25 011051](https://user-images.githubusercontent.com/82570289/234054846-dd11fd40-474a-412c-8a6b-9c214affc308.png)
+
+</div>
+</details>
+<br>
 
 💻 code
