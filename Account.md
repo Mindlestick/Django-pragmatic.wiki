@@ -26,8 +26,19 @@
 <br>
 
 ### ✔️ 회원 정보 수정
+  - decorator 이용해 로그인한 사용자가 회원 정보를 수정할 사용자와 같은지 확인
+  - django의 UserCreationForm을 상속 받아 커스터마이징한 AccountUpdateForm 사용(사용자 id는 수정하지 못하게 비활성화 처리)
+  - 회원 정보 수정 성공했으면 reverse_lazy로 원래 있던 페이지 복귀
 
-📷 View
+<details>
+<summary>📷 View</summary>
+<div markdown="1">
+
+<img width="505" alt="Untitled (2)" src="https://user-images.githubusercontent.com/82570289/234052463-ec66d3bb-f827-4ce1-9559-e6233a8e7c19.png">
+
+</div>
+</details>
+<br>
 
 ### ✔️ 회원 탈퇴
 
