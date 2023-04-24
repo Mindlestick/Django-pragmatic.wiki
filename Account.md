@@ -1,4 +1,4 @@
-<a href="https://github.com/Mindlestick/Django-pragmatic/blob/f6d4e3655d206f7eff7e455188d085cab60ce6e8/accountapp/views.py#L19" >🔗 Account App 이동</a>
+<a href="https://github.com/Mindlestick/Django-pragmatic/tree/f6d4e3655d206f7eff7e455188d085cab60ce6e8/accountapp" >## 🔗 Account App 이동</a>
 
 ### ✔️ 회원가입
   - django의 UserCreationForm 사용
