@@ -13,6 +13,8 @@
 > 프로필을 생성하지 않은 상태
 <img width="255" alt="스크린샷 2023-04-25 024803" src="https://user-images.githubusercontent.com/82570289/234076067-a68effba-975e-4473-ae69-3160baf18db3.png">
 
+<br>
+
 > 프로필을 생성
 <img width="320" alt="스크린샷 2023-04-25 025114" src="https://user-images.githubusercontent.com/82570289/234077940-fcdfbd40-5bed-44b8-8ec1-cbecfe10c840.png">
 
