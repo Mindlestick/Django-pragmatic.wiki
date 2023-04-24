@@ -1,5 +1,4 @@
-## 📌 계정(Account App)
-<a href="https://github.com/Mindlestick/Django-pragmatic/tree/f6d4e3655d206f7eff7e455188d085cab60ce6e8/accountapp"> 🔗 Account App 이동</a>
+## 📌 계정(Account App) <a href="https://github.com/Mindlestick/Django-pragmatic/tree/f6d4e3655d206f7eff7e455188d085cab60ce6e8/accountapp"> 🔗 Account App으로 이동</a>
 
 ### ✔️ 회원가입
   - django의 UserCreationForm 사용
