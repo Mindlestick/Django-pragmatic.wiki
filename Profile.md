@@ -3,8 +3,9 @@
 
 ### ✔️ 프로필 생성
   - 프로필을 아직 생성하지 않은 상태면 'Create Profile' 문구 노출
+  - 로그인한 사용자가 프로필을 수정할 사용자와 같으면 'Create Profile' 클릭 가능
   - 이미지 파일, 닉네임, 프로필 메세지 입력 받기
-  - 프로필 생성 성공했으면 reverse로 프로필 페이지 복귀
+  - 프로필 생성 성공했으면 reverse로 본인 프로필 페이지 복귀
 
 <details>
 <summary>📷 View</summary>
@@ -23,7 +24,19 @@
 <br>
 
 ### ✔️ 프로필 수정
+  - 로그인한 사용자가 프로필을 수정할 사용자와 같으면 수정 버튼 노출
+  - 수정할 이미지 파일, 닉네임, 프로필 메세지 입력 받기
+  - 프로필 수정 성공했으면 reverse로 본인 프로필 페이지 복귀
 
-📷 View
+<details>
+<summary>📷 View</summary>
+<div markdown="1">
+
+<img width="363" alt="Untitled (3)" src="https://user-images.githubusercontent.com/82570289/234079417-f68e00c2-fb52-4d6f-906e-14eea125bbbd.png">
+
+</div>
+</details>
+<br>
+
 
 💻 code
