@@ -2,7 +2,7 @@
 <a href="https://github.com/Mindlestick/Django-pragmatic/tree/f6d4e3655d206f7eff7e455188d085cab60ce6e8/profileapp">🔗Profile App 폴더로 이동</a>
 
 ### ✔️ 프로필 생성
-  - 프로필을 아직 생성하지 않은 상태면 'No Articles YET!' 문구 노출
+  - 프로필을 아직 생성하지 않은 상태면 'Create Profile' 문구 노출
   - 이미지 파일, 닉네임, 프로필 메세지 입력 받기
   - 프로필 생성 성공했으면 reverse로 프로필 페이지 복귀
 
