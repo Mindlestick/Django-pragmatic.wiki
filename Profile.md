@@ -32,16 +32,17 @@
 <summary>📷 View</summary>
 <div markdown="1">
 
-<img width="363" alt="Untitled (3)" src="https://user-images.githubusercontent.com/82570289/234079417-f68e00c2-fb52-4d6f-906e-14eea125bbbd.png">
-
-</div>
-</details>
-<br>
+<img width="951" alt="Untitled (6)" src="https://user-images.githubusercontent.com/82570289/234081681-ccaf5a54-3c2c-4c74-8299-dfb0223ba801.png">
 
 > 해당 유저가 로그인 한 상태(프로필 수정, 회원 정보 수정, 탈퇴 버튼 노출)
 <img width="852" alt="Untitled (4)" src="https://user-images.githubusercontent.com/82570289/234081336-fbe6bf78-f07d-41d0-8ff8-92f912f270b0.png">
 
 > 해당 유저가 로그인 하지 않은 상태(프로필 수정, 회원 정보 수정, 탈퇴 버튼 노출되지 않음)
 <img width="999" alt="Untitled (5)" src="https://user-images.githubusercontent.com/82570289/234081360-9b00d868-900f-48d8-9a32-d4be70be0159.png">
+
+</div>
+</details>
+<br>
+
 
 💻 code
