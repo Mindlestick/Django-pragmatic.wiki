@@ -11,6 +11,7 @@
 </div>
 </details>
 <br>
+
 ### ✔️ 로그인
   - django의 LoginView, LogoutView 사용
 
@@ -23,6 +24,7 @@
 </div>
 </details>
 <br>
+
 ### ✔️ 회원 정보 수정
 
 📷 View
