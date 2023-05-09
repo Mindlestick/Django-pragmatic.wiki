@@ -1,1 +1,59 @@
-test
+## 📌 게시글
+<a href="https://github.com/Mindlestick/Django-pragmatic/tree/f6d4e3655d206f7eff7e455188d085cab60ce6e8/articleapp">🔗Article App 폴더로 이동</a>
+
+### ✔️ 게시글 작성
+  - 제목과 사진을 작성하지 않으면 게시글 생성 불가능
+  - 카테고리를 지정하지 않아도 게시글 생성 가능
+  - 로그인하지 않은 사용자가 게시글을 작성하려고 하면 로그인 페이지로 이동
+
+
+<details>
+<summary>📷 View</summary>
+<div markdown="1">
+
+![127 0 0 1_8000_articles_create_](https://github.com/Mindlestick/Django-pragmatic/assets/82570289/cc1772d4-515f-4b20-ad10-38bd5f340dec)
+
+</div>
+</details>
+<br>
+
+### ✔️ 게시글 조회
+  - 한 페이지에 게시글 15개씩 노출되게 paginate_by 설정
+<a href="https://github.com/Mindlestick/Django-pragmatic/blob/b72f394770cf833f9e2e2a62abc7d5f800dcba07/articleapp/views.py#L61">💻 code</a>
+
+<details>
+<summary>📷 View</summary>
+<div markdown="1">
+
+![127 0 0 1_8000_articles_detail_41](https://github.com/Mindlestick/Django-pragmatic/assets/82570289/3533ae03-d757-4f9f-8942-481e9426b248)
+
+</div>
+</details>
+<br>
+
+### ✔️ 게시글 수정, 삭제
+  - 게시글 작성자 본인에게만 삭제와 수정 버튼 노출
+
+<details>
+<summary>📷 View</summary>
+<div markdown="1">
+
+<img width="736" alt="스크린샷 2023-05-10 003429" src="https://github.com/Mindlestick/Django-pragmatic/assets/82570289/9e23f49c-004c-4a32-b2ff-339e152f9d0a">
+
+</div>
+</details>
+<br>
+
+### ✔️ 댓글
+<a href="https://github.com/Mindlestick/Django-pragmatic/tree/f6d4e3655d206f7eff7e455188d085cab60ce6e8/commentapp">🔗Comment App 폴더로 이동</a>
+  - 댓글 작성자 본인에게만 삭제 버튼 노출
+
+<details>
+<summary>📷 View</summary>
+<div markdown="1">
+
+![127 0 0 1_8000_articles_detail_38](https://github.com/Mindlestick/Django-pragmatic/assets/82570289/0a24d0f9-52e8-46de-ab92-fcad4eb6c080)
+
+</div>
+</details>
+<br>
