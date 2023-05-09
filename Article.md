@@ -5,13 +5,14 @@
   - 제목과 사진을 작성하지 않으면 게시글 생성 불가능
   - 카테고리를 지정하지 않아도 게시글 생성 가능
   - 로그인하지 않은 사용자가 게시글을 작성하려고 하면 로그인 페이지로 이동
+  - 게시글 내용의 글씨체 변경 가능
 
 
 <details>
 <summary>📷 View</summary>
 <div markdown="1">
 
-![127 0 0 1_8000_articles_create_](https://github.com/Mindlestick/Django-pragmatic/assets/82570289/cc1772d4-515f-4b20-ad10-38bd5f340dec)
+<img width="513" alt="스크린샷 2023-05-10 005540" src="https://github.com/Mindlestick/Django-pragmatic/assets/82570289/19d93a38-9c4e-4b5e-9b73-c2cf07364546">
 
 </div>
 </details>
