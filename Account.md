@@ -66,7 +66,7 @@
 <div markdown="1">
 
 > 게시글 리스트 노출
-<img width="953" alt="스크린샷 2023-04-25 013510" src="https://user-images.githubusercontent.com/82570289/234060614-2a871d91-46bf-4b3a-8285-5591ba371ccf.png">
+![스크린샷 2023-05-09 141520](https://user-images.githubusercontent.com/82570289/237000493-21f36b24-d9b8-4635-b092-c24e36fbdbd5.png)
 
 <br><br>
 
