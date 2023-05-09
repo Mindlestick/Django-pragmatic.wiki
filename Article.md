@@ -20,7 +20,7 @@
 <br>
 
 ### ✔️ 게시글 조회
-  - MagicGrid를 이용한 카드형 배치
+  - MagicGrid를 이용한 카드형 배치 <a href="https://github.com/Mindlestick/Django-pragmatic/tree/a5040d6799bd0a96864075f499a50bb516897cf8/templates/snippets">💻 code</a>
   - 한 페이지에 게시글 15개씩 노출되게 paginate_by 설정
 <a href="https://github.com/Mindlestick/Django-pragmatic/blob/b72f394770cf833f9e2e2a62abc7d5f800dcba07/articleapp/views.py#L61">💻 code</a>
 
