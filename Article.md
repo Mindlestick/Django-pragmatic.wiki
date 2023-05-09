@@ -5,7 +5,8 @@
   - 제목과 사진을 작성하지 않으면 게시글 생성 불가능
   - 카테고리를 지정하지 않아도 게시글 생성 가능
   - 로그인하지 않은 사용자가 게시글을 작성하려고 하면 로그인 페이지로 이동
-  - 게시글 내용의 글씨체 변경 가능
+  - 오픈소스(Medium Editor)를 이용해 게시글 내용 글씨체 변경 가능
+<a href="https://github.com/Mindlestick/Django-pragmatic/blob/a5040d6799bd0a96864075f499a50bb516897cf8/articleapp/templates/articleapp/create.html#L5">💻 code</a>
 
 
 <details>
@@ -19,8 +20,10 @@
 <br>
 
 ### ✔️ 게시글 조회
+  - MagicGrid를 이용한 카드형 배치
   - 한 페이지에 게시글 15개씩 노출되게 paginate_by 설정
 <a href="https://github.com/Mindlestick/Django-pragmatic/blob/b72f394770cf833f9e2e2a62abc7d5f800dcba07/articleapp/views.py#L61">💻 code</a>
+
 <details>
 <summary>📷 View</summary>
 <div markdown="1">
