@@ -19,7 +19,7 @@
 
 ### ✔️ 게시글 조회
   - 한 페이지에 게시글 15개씩 노출되게 paginate_by 설정
-
+<a href="https://github.com/Mindlestick/Django-pragmatic/blob/b72f394770cf833f9e2e2a62abc7d5f800dcba07/articleapp/views.py#L61">💻 code</a>
 <details>
 <summary>📷 View</summary>
 <div markdown="1">
