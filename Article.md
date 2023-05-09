@@ -19,13 +19,12 @@
 
 ### ✔️ 게시글 조회
   - 한 페이지에 게시글 15개씩 노출되게 paginate_by 설정
-<a href="https://github.com/Mindlestick/Django-pragmatic/blob/b72f394770cf833f9e2e2a62abc7d5f800dcba07/articleapp/views.py#L61">💻 code</a>
 
 <details>
 <summary>📷 View</summary>
 <div markdown="1">
 
-![127 0 0 1_8000_articles_detail_41](https://github.com/Mindlestick/Django-pragmatic/assets/82570289/3533ae03-d757-4f9f-8942-481e9426b248)
+<img width="1242" alt="스크린샷 2023-05-09 233727" src="https://github.com/Mindlestick/Django-pragmatic/assets/82570289/6677655c-4586-46ed-b4fd-32d60515c020">
 
 </div>
 </details>
@@ -37,6 +36,8 @@
 <details>
 <summary>📷 View</summary>
 <div markdown="1">
+
+![127 0 0 1_8000_articles_detail_41](https://github.com/Mindlestick/Django-pragmatic/assets/82570289/3533ae03-d757-4f9f-8942-481e9426b248)
 
 <img width="736" alt="스크린샷 2023-05-10 003429" src="https://github.com/Mindlestick/Django-pragmatic/assets/82570289/9e23f49c-004c-4a32-b2ff-339e152f9d0a">
 
